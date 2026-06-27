@@ -12,6 +12,12 @@ A tiny practice project for learning the GitHub pull request workflow.
 python greet.py
 ```
 
+## Running the tests
+
+```bash
+python -m unittest
+```
+
 ## Why this repo exists
 
 This repo is a safe sandbox to practice the everyday Git and GitHub flow:
